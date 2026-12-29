@@ -86,10 +86,10 @@ def render_svg(theme_name: str) -> str:
       <circle cx="0" cy="0" r="3.5" fill="{t["accent_dot"]}" />
     </g>
 
-    <!-- Availability Status -->
+    <!-- Quiet Handle Eyebrow -->
     <circle cx="49" cy="44.5" r="7" fill="{t["accent_dot"]}" opacity="0.18" />
     <circle cx="49" cy="44.5" r="3.4" fill="{t["accent_dot"]}" />
-    <text x="64" y="49" font-family="{font_sans}" font-size="14" font-weight="500" fill="{t["ink_muted"]}">Open to Summer &apos;27 SWE &amp; ML internships</text>
+    <text x="64" y="48.5" font-family="{font_mono}" font-size="13" font-weight="500" letter-spacing="0.4" fill="{t["ink_muted"]}">@SAJAL-MALHOTRA</text>
 
     <!-- Display Name -->
     <text x="44" y="106" font-family="{font_sans}" font-size="46" font-weight="700" letter-spacing="-1.5" fill="{t["ink_primary"]}">Sajal Malhotra</text>
